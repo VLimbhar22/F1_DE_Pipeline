@@ -1,0 +1,7 @@
+apache-airflow==2.10.5
+apache-airflow-providers-ftp==3.6.0
+pandas
+fastf1
+numpy
+configparser
+s3fs
